@@ -1,0 +1,20 @@
+{
+  "apps": [
+    {
+      "name": "Instagram Plus",
+      "bundleID": "com.mohammed.insta",
+      "version": "1.0",
+      "down": "https://github.com/hnxnel-beep/-/releases/download/v1.0/Stepz_Step_Counter_._Tracker_v4_10_36_Subscription_Unlocked_blatant.ipa",
+      "icon": "https://static.vecteezy.com/system/resources/previews/018/930/413/original/instagram-logo-instagram-icon-transparent-free-png.png",
+      "dev": "متجر محمد"
+    },
+    {
+      "name": "YouTube Pro",
+      "bundleID": "com.mohammed.youtube",
+      "version": "1.0",
+      "down": "https://github.com/hnxnel-beep/-/releases/download/v1.0/Stepz_Step_Counter_._Tracker_v4_10_36_Subscription_Unlocked_blatant.ipa",
+      "icon": "https://static.vecteezy.com/system/resources/previews/018/930/413/original/instagram-logo-instagram-icon-transparent-free-png.png",
+      "dev": "متجر محمد"
+    }
+  ]
+}
