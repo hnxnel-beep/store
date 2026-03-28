@@ -1,12 +1,16 @@
 {
+  "name": "Mohammed Store",
+  "identifier": "com.mohammed.store",
+  "sourceURL": "https://pastebin.com/raw/i4PuPT2v",
   "apps": [
     {
       "name": "Instagram Plus",
       "bundleID": "com.mohammed.insta",
       "version": "1.0",
-      "down": "https://github.com/hnxnel-beep/-/releases/download/v1.0/Stepz_Step_Counter_._Tracker_v4_10_36_Subscription_Unlocked_blatant.ipa",
-      "icon": "https://static.vecteezy.com/system/resources/previews/018/930/413/original/instagram-logo-instagram-icon-transparent-free-png.png",
-      "dev": "متجر محمد"
+      "itms-services": "https://github.com/hnxnel-beep/-/releases/download/v1.0/Stepz_Step_Counter_._Tracker_v4_10_36_Subscription_Unlocked_blatant.ipa",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/9f/c4/919fc49e-1e42-1840-062e-836e4313f8f1/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg",
+      "developerName": "Mohammed",
+      "description": "نسخة انستقرام معدلة بمميزات حصرية"
     }
   ]
 }
